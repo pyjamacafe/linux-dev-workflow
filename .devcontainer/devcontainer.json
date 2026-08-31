@@ -22,7 +22,8 @@
             ],
             "terminal.integrated.sendKeybindingsToShell": true,
             "extensions.ignoreRecommendations": true,
-            "remote.autoForwardPorts": false
+            "remote.autoForwardPorts": false,
+            "chat.agent.enabled": false
         },
         "extensions": [
             "ZixuanWang.linkerscript",
